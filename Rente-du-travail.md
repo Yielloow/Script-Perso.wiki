@@ -1,9 +1,5 @@
-Utilisation de l'IA
+lien vers ma vidéo :
 
-[lien vers la documentation de l utilisation de l IA](https://github.com/CryptoGot/ScriptPerso/wiki/Utilisation-des-outils-d'IA-dans-ce-projet)
-Fonctionnalités SMART
+lien vers la documentation de l utilisation de l IA : https://github.com/Yielloow/Script-Perso/wiki/Utilisation-de-l'IA
 
-[lien vers SMART](https://github.com/CryptoGot/ScriptPerso/wiki/Fonctionnalit%C3%A9s-SMART)
-Vidéo
-
-[lien vers ma vidéo](https://ephec-my.sharepoint.com/:v:/g/personal/he202289_students_ephec_be/EVl0DeG9631Fu2p4OekVNxABjkyKysHnYCKzkRy-4TrcHA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=nAeqNP)
+lien vers SMART : (https://github.com/CryptoGot/ScriptPerso/wiki/Fonctionnalit%C3%A9s-SMART)
