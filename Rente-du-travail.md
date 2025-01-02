@@ -1,4 +1,4 @@
-lien vers ma vidéo :
+lien vers ma vidéo : https://youtu.be/8UBu8_Gpw7Y
 
 lien vers le cahier des charges : https://github.com/Yielloow/Script-Perso/wiki/Cachier-des-charges
 
