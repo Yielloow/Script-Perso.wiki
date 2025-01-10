@@ -1,59 +1,33 @@
 # Fonctionnalités SMART
 
-Le programme développé intègre des fonctionnalités claires, mesurables, réalisables, adaptées et limitées dans le temps (SMART), conçues pour simplifier et automatiser la gestion des stocks d’une entreprise.
+Ce programme est conçu pour automatiser et optimiser la gestion des stocks au sein d'une entreprise. Ci-dessous une vue détaillée des principales fonctionnalités.
 
----
+## 1. Fusion de fichiers CSV
 
-## 1. **Fusion des fichiers CSV**
+- **Objectif** : Centraliser les données provenant de plusieurs fichiers CSV relatifs aux produits, catégories, quantités et prix en un seul fichier consolidé.
+- **Détails techniques** : Chaque fichier est vérifié pour s’assurer qu'il inclut les colonnes nécessaires ('product', 'category', 'quantity', 'price'). Si des erreurs sont détectées (colonnes manquantes, fichier vide), un message d’erreur est généré.
+- **Avantage** : Cette fonctionnalité permet de centraliser les informations pour minimiser les erreurs et optimiser la gestion des stocks.
 
-- **Spécifique** : Combine plusieurs fichiers CSV contenant des données sur les stocks (nom du produit, catégorie, quantité, prix) en une seule base consolidée.
-- **Mesurable** : Valide chaque fichier pour vérifier la présence des colonnes nécessaires et signale les anomalies (colonnes manquantes ou fichiers vides).
-- **Réalisable** : Accepte un nombre illimité de fichiers en entrée et produit une base de données centralisée prête à être utilisée.
-- **Adaptée** : Compatible avec les formats CSV standards largement utilisés dans les entreprises.
-- **Temporel** : La consolidation est effectuée immédiatement après l’exécution du script.
+## 2. Recherche par produit ou catégorie
 
----
+- **Objectif** : Offrir un moyen rapide de rechercher des informations relatives à un produit spécifique ou à une catégorie entière.
+- **Détails techniques** : L'utilisateur peut effectuer une recherche en ligne de commande avec les options `--search-product` pour un produit ou `--search-category` pour une catégorie. Les résultats seront affichés ou un message signalant l'absence de données.
+- **Avantage** : Pratique pour les gestionnaires d'inventaire souhaitant accéder rapidement à des informations spécifiques sans avoir à parcourir de grands fichiers.
 
-## 2. **Recherche d’informations**
+## 3. Génération de rapports
 
-- **Spécifique** : Offre une recherche ciblée sur un produit spécifique ou une catégorie entière.
-- **Mesurable** : Affiche les résultats directement dans la console et informe l'utilisateur si aucune correspondance n'est trouvée.
-- **Réalisable** : Optimisé pour traiter rapidement de grands volumes de données grâce à la bibliothèque pandas.
-- **Adaptée** : Indispensable pour les entreprises souhaitant un accès rapide et précis aux informations sur leurs stocks.
-- **Temporel** : Les résultats sont disponibles instantanément après la soumission de la requête.
+- **Objectif** : Créer un rapport détaillé des stocks par catégorie, avec les totaux de quantités et les moyennes des prix.
+- **Détails techniques** : Le rapport est exporté sous forme de fichier CSV. L’utilisateur peut choisir l’emplacement du fichier à sauvegarder avec l'option `-o` ou `--output`.
+- **Avantage** : Fournit une vue d'ensemble des stocks, essentielle pour la prise de décisions stratégiques liées aux achats et à la logistique.
 
----
+## 4. Gestion des erreurs robustes
 
-## 3. **Création de rapports**
+- **Objectif** : Garantir un programme stable et fiable en capturant et gérant les erreurs courantes, telles que les fichiers manquants ou les colonnes absentes.
+- **Détails techniques** : Des exceptions comme `FileNotFoundError` ou `KeyError` sont interceptées, et des messages d'erreur détaillés sont fournis pour aider l'utilisateur à résoudre les problèmes.
+- **Avantage** : Améliore la fiabilité du programme, permettant une utilisation continue même en présence de données incomplètes ou erronées.
 
-- **Spécifique** : Produit une synthèse par catégorie, incluant la somme des quantités et la moyenne des prix.
-- **Mesurable** : Enregistre les résultats dans un fichier CSV défini par l’utilisateur.
-- **Réalisable** : Génère le rapport même si certains fichiers contiennent des données manquantes ou des anomalies mineures.
-- **Adaptée** : Idéal pour les responsables logistiques souhaitant une vue d’ensemble rapide des stocks par département ou catégorie.
-- **Temporel** : Le rapport est créé et sauvegardé immédiatement après l’exécution de la commande.
+## 5. Interface en ligne de commande intuitive
 
----
-
-## 4. **Gestion des erreurs**
-
-- **Spécifique** : Identifie les problèmes courants comme les fichiers introuvables, les colonnes manquantes ou les fichiers vides, et informe l'utilisateur avec des messages explicites.
-- **Mesurable** : Chaque erreur est associée à un message clair affiché dans la console.
-- **Réalisable** : Capture et gère efficacement les exceptions courantes telles que `FileNotFoundError` ou `KeyError`.
-- **Adaptée** : Indispensable pour garantir une expérience utilisateur fluide et sans interruptions.
-- **Temporel** : Les erreurs sont détectées et signalées en temps réel, dès leur apparition.
-
----
-
-## 5. **Interface intuitive en ligne de commande**
-
-- **Spécifique** : Propose des options d’interaction simples comme `--rechercher-produit` ou `--rechercher-categorie`.
-- **Mesurable** : Chaque fonctionnalité peut être exécutée en moins de cinq étapes.
-- **Réalisable** : Construit avec la bibliothèque argparse, offrant une navigation fluide et ergonomique.
-- **Adaptée** : Accessible même pour les utilisateurs peu techniques grâce à des instructions claires.
-- **Temporel** : Toutes les commandes s’exécutent immédiatement après leur saisie.
-
----
-
-# Conclusion
-
-Ces fonctionnalités apportent une solution complète et pratique pour améliorer l’efficacité de la gestion des stocks, tout en offrant une interface conviviale et des outils robustes adaptés aux besoins opérationnels.
+- **Objectif** : Fournir une interface simple permettant d'effectuer des tâches telles que la fusion de fichiers, la recherche de produits ou la génération de rapports.
+- **Détails techniques** : La bibliothèque `argparse` est utilisée pour définir des arguments clairs. Par exemple, pour rechercher un produit, l'utilisateur peut utiliser l’argument `--search-product` suivi du nom du produit recherché.
+- **Avantage** : Facilite l’utilisation du programme, même pour les utilisateurs avec des compétences techniques limitées.
